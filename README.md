@@ -48,16 +48,16 @@ R² = 0.19 (F = 16.0, p < 0.001)
 
 | File | Content |
 |---|---|
-| `AHMED_ALI_Morgane_projet3.ipynb` | Data cleaning, descriptive plots and regression |
+| `Twitch_Users_Analysis.ipynb` | Data cleaning, descriptive plots and regression |
 | `TwitchDataFile.csv` | Survey responses |
-| `Rapport_Exam03_Morgane_AhmedAli.pdf` | Written report (English) |
-| `Support_Oral_Morgane_AhmedAli.pdf` | Slides for the oral presentation |
+| `Rapport.pdf` | Written report (English) |
+| `Support_Oral.pdf` | Slides for the oral presentation |
 
 ## Run it
 
 ```bash
 pip install pandas seaborn matplotlib scipy statsmodels jupyter
-jupyter notebook AHMED_ALI_Morgane_projet3.ipynb
+jupyter notebook Twitch_Users_Analysis.ipynb
 ```
 
 *Project carried out in February 2025.*
